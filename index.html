@@ -1,0 +1,2263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saized Al Noor &amp; Rujba Hoque Shornil — Our Love Story</title>
+  <meta name="description" content="Our love story — Saized Al Noor & Rujba Hoque Shornil, together since April 4, 2026.">
+
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond, Dancing Script, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #12070c;
+      --bg2: #1c0b14;
+      --card: #26101c;
+      --rose: #e84a76;
+      --rose-bright: #ff5c8a;
+      --rose-soft: #ff9eb5;
+      --gold: #f3d7a8;
+      --gold-deep: #d4ad73;
+      --gold-soft: rgba(243, 215, 168, 0.24);
+      --text: #fbf2f5;
+      --muted: #c7a9b4;
+      --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: rgba(232, 74, 118, 0.35);
+      color: #fff7ea;
+    }
+
+    /* Ambient Background Canvas */
+    #ambientCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    header, section, footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Animated Rose-Gold Shimmer Text */
+    .shimmer-gold {
+      background: linear-gradient(
+        110deg,
+        #f3d7a8 0%,
+        #fff5e4 30%,
+        #e7b980 50%,
+        #fff5e4 70%,
+        #f3d7a8 100%
+      );
+      background-size: 240% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: goldSheen 7s linear infinite;
+    }
+
+    @keyframes goldSheen {
+      0% { background-position: 0% center; }
+      100% { background-position: 240% center; }
+    }
+
+    /* ==================== HERO SECTION ==================== */
+    header.hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 68px 22px 64px;
+      background:
+        radial-gradient(ellipse 80% 55% at 50% 15%, rgba(92, 22, 56, 0.7) 0%, rgba(36, 11, 24, 0.45) 48%, var(--bg) 100%);
+    }
+
+    .hero-inner {
+      max-width: 880px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.36em;
+      text-transform: uppercase;
+      color: var(--gold);
+      opacity: 0.92;
+      margin-bottom: 18px;
+      animation: heroFadeUp 0.9s var(--ease-silk) both;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.35rem, 6.2vw, 4.7rem);
+      font-weight: 700;
+      line-height: 1.14;
+      color: var(--text);
+      letter-spacing: -0.01em;
+      animation: heroFadeUp 1s var(--ease-silk) 0.1s both;
+    }
+
+    .hero h1 .amp {
+      font-family: 'Dancing Script', cursive;
+      font-weight: 600;
+      color: var(--rose-bright);
+      font-size: 1.18em;
+      margin: 0 0.16em;
+      vertical-align: middle;
+      text-shadow: 0 0 28px rgba(232, 74, 118, 0.45);
+    }
+
+    /* Arched Rose-Gold Couple Portrait Frame */
+    .couple-frame {
+      margin: 36px 0 28px;
+      width: 244px;
+      height: 306px;
+      padding: 6px;
+      border-radius: 150px 150px 26px 26px;
+      background: linear-gradient(145deg, rgba(243, 215, 168, 0.7), rgba(232, 74, 118, 0.36), rgba(243, 215, 168, 0.22));
+      box-shadow:
+        0 26px 64px rgba(0, 0, 0, 0.68),
+        0 0 46px rgba(232, 74, 118, 0.16);
+      animation: heroFadeUp 1.05s var(--ease-silk) 0.2s both;
+      transition: transform 0.6s var(--ease-silk), box-shadow 0.6s var(--ease-silk);
+    }
+
+    .couple-frame:hover {
+      transform: translateY(-4px);
+      box-shadow:
+        0 32px 72px rgba(0, 0, 0, 0.72),
+        0 0 56px rgba(243, 215, 168, 0.22);
+    }
+
+    .couple-frame-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 144px 144px 20px 20px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #2a1120 0%, #160810 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .couple-frame-inner img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+      cursor: zoom-in;
+      transition: transform 0.75s var(--ease-silk);
+    }
+
+    .couple-frame-inner:hover img {
+      transform: scale(1.05);
+    }
+
+    .couple-fallback {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .monogram-circle {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 1px solid rgba(243, 215, 168, 0.42);
+      background: rgba(18, 7, 12, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.05rem;
+      color: var(--gold);
+      margin-bottom: 14px;
+      box-shadow: inset 0 0 22px rgba(243, 215, 168, 0.1);
+    }
+
+    .couple-fallback p {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+
+    .couple-fallback code {
+      margin-top: 6px;
+      font-size: 0.7rem;
+      color: rgba(199, 169, 180, 0.65);
+    }
+
+    .tagline {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.18rem, 2.4vw, 1.48rem);
+      color: rgba(251, 242, 245, 0.9);
+      max-width: 620px;
+      animation: heroFadeUp 1.05s var(--ease-silk) 0.3s both;
+    }
+
+    /* Live Counter */
+    .counter {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+      gap: 14px;
+      width: 100%;
+      max-width: 680px;
+      animation: heroFadeUp 1.1s var(--ease-silk) 0.38s both;
+    }
+
+    .unit {
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015));
+      border: 1px solid rgba(243, 215, 168, 0.24);
+      border-radius: 16px;
+      padding: 16px 10px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.36);
+      transition: transform 0.35s var(--ease-silk), border-color 0.35s ease;
+    }
+
+    .unit:hover {
+      transform: translateY(-3px);
+      border-color: rgba(243, 215, 168, 0.48);
+    }
+
+    .unit b {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.48rem, 3.2vw, 2.05rem);
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1.12;
+      transition: transform 0.28s var(--ease-silk), opacity 0.28s ease;
+    }
+
+    .unit b.tick {
+      animation: digitPop 0.32s var(--ease-silk);
+    }
+
+    @keyframes digitPop {
+      0% { transform: translateY(-4px) scale(0.95); opacity: 0.65; }
+      100% { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .unit span {
+      display: block;
+      margin-top: 6px;
+      font-size: 0.66rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .since {
+      margin-top: 20px;
+      font-size: 0.84rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      animation: heroFadeUp 1.1s var(--ease-silk) 0.45s both;
+    }
+
+    .scroll-cue {
+      margin-top: 46px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--rose-soft);
+      text-decoration: none;
+      font-size: 0.78rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      transition: color 0.25s ease;
+      animation: heroFadeUp 1.15s var(--ease-silk) 0.55s both, gentleBob 2.6s ease-in-out 1.4s infinite;
+    }
+
+    .scroll-cue:hover {
+      color: var(--gold);
+    }
+
+    @keyframes heroFadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes gentleBob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(7px); }
+    }
+
+    /* ==================== SECTIONS COMMON ==================== */
+    .block {
+      padding: 100px 0;
+    }
+
+    .block.alt {
+      background: rgba(28, 11, 20, 0.66);
+      border-top: 1px solid rgba(243, 215, 168, 0.09);
+      border-bottom: 1px solid rgba(243, 215, 168, 0.09);
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 56px;
+    }
+
+    .section-head .kicker {
+      font-size: 0.74rem;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: var(--rose-soft);
+      margin-bottom: 10px;
+    }
+
+    .section-head h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4.6vw, 3.05rem);
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .section-head p {
+      margin-top: 10px;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.22rem;
+      color: var(--muted);
+    }
+
+    .section-head .divider {
+      width: 72px;
+      height: 2px;
+      margin: 22px auto 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      border-radius: 2px;
+    }
+
+    /* Silky Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.9s var(--ease-silk), transform 0.9s var(--ease-silk);
+      transition-delay: var(--delay, 0ms);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==================== GALLERY ==================== */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      perspective: 1100px;
+    }
+
+    .photo-card {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      border-radius: 18px;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid rgba(243, 215, 168, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform 0.45s var(--ease-silk), border-color 0.45s ease, box-shadow 0.45s ease;
+    }
+
+    .photo-card:hover {
+      border-color: rgba(243, 215, 168, 0.58);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.6), 0 0 32px rgba(243, 215, 168, 0.14);
+    }
+
+    .photo-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.75s var(--ease-silk);
+    }
+
+    .photo-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .photo-ph {
+      padding: 24px;
+      text-align: center;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .photo-ph .ph-num {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 0.98rem;
+      color: var(--gold);
+    }
+
+    .photo-ph code {
+      font-size: 0.68rem;
+      color: rgba(199, 169, 180, 0.7);
+      word-break: break-all;
+      max-width: 90%;
+    }
+
+    .photo-cap {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 48px 18px 16px;
+      background: linear-gradient(transparent, rgba(12, 4, 9, 0.9));
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      color: #fff7ea;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.38s var(--ease-silk), transform 0.38s var(--ease-silk);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .photo-card:hover .photo-cap {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==================== ULTRA-REALISTIC LUNAR PHASE SECTION ==================== */
+    .moon-card {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      border-radius: 28px;
+      padding: 52px 46px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 22% 24%, rgba(243, 215, 168, 0.08) 0%, transparent 48%),
+        radial-gradient(circle at 82% 80%, rgba(232, 74, 118, 0.07) 0%, transparent 50%),
+        linear-gradient(155deg, #130812 0%, #0b050d 55%, #070309 100%);
+      border: 1px solid rgba(243, 215, 168, 0.24);
+      box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.68),
+        inset 0 0 60px rgba(243, 215, 168, 0.04);
+      display: grid;
+      grid-template-columns: 1.05fr 1.1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    /* Animated Starfield Canvas behind Moon Card */
+    #starfieldCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .moon-visual, .moon-info {
+      position: relative;
+      z-index: 1;
+    }
+
+    .moon-visual {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #moonCanvas {
+      width: 280px;
+      height: 280px;
+      max-width: 100%;
+      filter: drop-shadow(0 0 28px rgba(243, 215, 168, 0.16));
+      animation: moonFloat 7s ease-in-out infinite;
+    }
+
+    @keyframes moonFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .moon-info .moon-script {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.95rem;
+      color: var(--rose-soft);
+      margin-bottom: 6px;
+    }
+
+    .moon-info h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.85rem, 3.6vw, 2.5rem);
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .moon-date {
+      margin-top: 6px;
+      font-size: 0.84rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: rgba(251, 242, 245, 0.88);
+    }
+
+    .moon-pill {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 20px;
+      border-radius: 999px;
+      background: rgba(18, 7, 12, 0.78);
+      border: 1px solid rgba(243, 215, 168, 0.26);
+      font-size: 0.88rem;
+      color: var(--text);
+      backdrop-filter: blur(6px);
+    }
+
+    .moon-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 12px var(--gold);
+    }
+
+    .moon-caption {
+      margin-top: 24px;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      line-height: 1.55;
+      color: rgba(232, 209, 218, 0.88);
+    }
+
+    /* ==================== WHY I LOVE YOU (2x2 GRID) ==================== */
+    .reasons-grid {
+      max-width: 880px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .reason-card {
+      background: linear-gradient(155deg, rgba(38, 16, 28, 0.92), rgba(24, 9, 17, 0.95));
+      border: 1px solid rgba(243, 215, 168, 0.18);
+      border-radius: 22px;
+      padding: 34px 30px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.45s var(--ease-silk), border-color 0.45s ease, box-shadow 0.45s ease;
+    }
+
+    .reason-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(243, 215, 168, 0.48);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.48), 0 0 28px rgba(232, 74, 118, 0.12);
+    }
+
+    .reason-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .reason-num {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--gold);
+      line-height: 1;
+      letter-spacing: 0.06em;
+    }
+
+    .reason-heart {
+      color: rgba(232, 74, 118, 0.78);
+      font-size: 1.08rem;
+      transition: transform 0.35s var(--ease-silk);
+    }
+
+    .reason-card:hover .reason-heart {
+      transform: scale(1.22);
+    }
+
+    .reason-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.32rem;
+      line-height: 1.48;
+      color: var(--text);
+    }
+
+    /* ==================== INTERACTIVE 3D WAX-SEALED ENVELOPE LOVE LETTER ==================== */
+    .envelope-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      max-width: 760px;
+      margin: 0 auto;
+      position: relative;
+      min-height: 360px;
+    }
+
+    /* Closed Envelope Container */
+    .envelope-scene {
+      position: relative;
+      width: min(100%, 440px);
+      height: 290px;
+      perspective: 1200px;
+      cursor: pointer;
+      transition: opacity 0.55s var(--ease-silk), transform 0.65s var(--ease-silk), height 0.65s var(--ease-silk);
+    }
+
+    .envelope-scene:hover .envelope-body {
+      transform: translateY(-5px);
+      box-shadow: 0 32px 72px rgba(0, 0, 0, 0.68), 0 0 38px rgba(243, 215, 168, 0.14);
+    }
+
+    .envelope-body {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 14px;
+      background: linear-gradient(155deg, #3c1226 0%, #270b18 65%, #1d0711 100%);
+      border: 1px solid rgba(243, 215, 168, 0.35);
+      box-shadow:
+        0 26px 64px rgba(0, 0, 0, 0.65),
+        inset 0 0 0 4px rgba(243, 215, 168, 0.08);
+      transition: transform 0.45s var(--ease-silk), box-shadow 0.45s var(--ease-silk);
+      transform-style: preserve-3d;
+    }
+
+    /* Cream Inner Trim */
+    .envelope-body::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border-radius: 9px;
+      border: 1px solid rgba(243, 215, 168, 0.22);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Letter peeking inside pocket during opening */
+    .envelope-letter-peek {
+      position: absolute;
+      left: 7%;
+      right: 7%;
+      bottom: 14px;
+      height: 82%;
+      border-radius: 10px;
+      background: linear-gradient(165deg, #fffaf3 0%, #f6e7d8 100%);
+      border: 1px solid rgba(212, 173, 115, 0.45);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+      z-index: 2;
+      transform: translateY(0);
+      opacity: 0.96;
+      transition: transform 0.85s var(--ease-silk), opacity 0.5s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 26px;
+      pointer-events: none;
+    }
+
+    .envelope-letter-peek span {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.55rem;
+      color: #6b1d39;
+    }
+
+    /* Bottom & Side Envelope Pocket Flaps */
+    .envelope-pocket {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      overflow: hidden;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .envelope-pocket::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(32deg, #351021 49.5%, transparent 50%),
+        linear-gradient(148deg, #2d0d1c 49.5%, transparent 50%);
+      opacity: 0.96;
+    }
+
+    .envelope-pocket::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, #3f1428 0%, #2a0b19 52%, transparent 52.5%);
+      clip-path: polygon(0 100%, 50% 46%, 100% 100%);
+      border-top: 1px solid rgba(243, 215, 168, 0.25);
+    }
+
+    /* Calligraphy Address on Envelope Front */
+    .envelope-address {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 24px;
+      z-index: 4;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .envelope-address .to-line {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.75rem;
+      color: var(--gold);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Top Triangular Flap (3D Rotating) */
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 58%;
+      z-index: 5;
+      transform-origin: top center;
+      transform: rotateX(0deg);
+      transition: transform 0.78s var(--ease-silk), filter 0.78s ease;
+      transform-style: preserve-3d;
+      pointer-events: none;
+    }
+
+    .envelope-flap-face {
+      position: absolute;
+      inset: 0;
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      background: linear-gradient(180deg, #4b1830 0%, #310e1f 100%);
+      box-shadow: inset 0 1px 0 rgba(243, 215, 168, 0.45);
+      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.45));
+    }
+
+    /* Embossed Wax Seal */
+    .wax-seal-btn {
+      position: absolute;
+      top: 54%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 6;
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      border: 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 32% 28%, #d83154 0%, #961531 58%, #580819 100%);
+      box-shadow:
+        0 10px 26px rgba(0, 0, 0, 0.62),
+        inset 0 2px 6px rgba(255, 198, 212, 0.42),
+        inset 0 -4px 8px rgba(42, 4, 12, 0.75),
+        0 0 0 2px rgba(243, 215, 168, 0.5);
+      font-family: 'Playfair Display', serif;
+      font-size: 0.88rem;
+      letter-spacing: 0.12em;
+      font-weight: 600;
+      color: #fff3dd;
+      transition: transform 0.42s var(--ease-silk), opacity 0.42s ease, box-shadow 0.42s ease;
+      animation: sealPulse 2.8s ease-in-out infinite;
+    }
+
+    .wax-seal-btn:hover {
+      transform: translate(-50%, -50%) scale(1.08);
+      box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.68),
+        0 0 24px rgba(243, 215, 168, 0.32),
+        inset 0 2px 6px rgba(255, 198, 212, 0.5),
+        0 0 0 2px rgba(243, 215, 168, 0.75);
+    }
+
+    @keyframes sealPulse {
+      0%, 100% { box-shadow: 0 10px 26px rgba(0, 0, 0, 0.62), 0 0 0 2px rgba(243, 215, 168, 0.48), 0 0 0 0 rgba(243, 215, 168, 0.25); }
+      50% { box-shadow: 0 10px 26px rgba(0, 0, 0, 0.62), 0 0 0 2px rgba(243, 215, 168, 0.68), 0 0 0 12px rgba(243, 215, 168, 0); }
+    }
+
+    .envelope-hint {
+      margin-top: 22px;
+      font-size: 0.78rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--rose-soft);
+      opacity: 0.85;
+      transition: opacity 0.4s ease;
+    }
+
+    /* Envelope Opening States */
+    .envelope-stage.opening .wax-seal-btn {
+      animation: none;
+      opacity: 0;
+      transform: translate(-50%, -68%) scale(1.18);
+      pointer-events: none;
+    }
+
+    .envelope-stage.opening .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    .envelope-stage.opening .envelope-letter-peek {
+      transform: translateY(-96px);
+    }
+
+    .envelope-stage.opening .envelope-hint {
+      opacity: 0;
+    }
+
+    .envelope-stage.opened .envelope-scene {
+      opacity: 0;
+      transform: translateY(28px) scale(0.92);
+      height: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .envelope-stage.opened .envelope-hint {
+      display: none;
+    }
+
+    /* Full Expanded Letter Stationery */
+    .letter-stationery {
+      width: 100%;
+      max-width: 720px;
+      border-radius: 24px;
+      padding: 16px;
+      background: linear-gradient(150deg, #2d1221 0%, #190912 100%);
+      box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.68),
+        inset 0 0 0 1px rgba(243, 215, 168, 0.28);
+      opacity: 0;
+      transform: translateY(42px) scale(0.96);
+      max-height: 0;
+      overflow: hidden;
+      pointer-events: none;
+      transition: opacity 0.8s var(--ease-silk), transform 0.8s var(--ease-silk), max-height 0.9s var(--ease-silk);
+    }
+
+    .envelope-stage.opened .letter-stationery {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      max-height: 1400px;
+      pointer-events: auto;
+    }
+
+    .letter-paper {
+      border-radius: 16px;
+      border: 1px solid rgba(243, 215, 168, 0.25);
+      background: linear-gradient(165deg, rgba(255, 248, 240, 0.06) 0%, rgba(255, 232, 238, 0.02) 100%);
+      padding: 46px 44px 38px;
+      position: relative;
+    }
+
+    .letter-crest {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      opacity: 0.8;
+      margin-bottom: 26px;
+    }
+
+    .letter-to {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.35rem;
+      color: var(--rose-soft);
+      margin-bottom: 20px;
+    }
+
+    .letter-body {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 400;
+      line-height: 1.85;
+      color: rgba(251, 242, 245, 0.94);
+      white-space: pre-line;
+    }
+
+    .letter-sign {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(243, 215, 168, 0.16);
+      text-align: right;
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.2rem;
+      color: var(--gold);
+    }
+
+    .seal-back-wrap {
+      margin-top: 26px;
+      text-align: center;
+    }
+
+    .btn-seal-back {
+      background: transparent;
+      border: 1px solid rgba(243, 215, 168, 0.3);
+      color: var(--muted);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 10px 22px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .btn-seal-back:hover {
+      color: var(--gold);
+      border-color: rgba(243, 215, 168, 0.65);
+      background: rgba(243, 215, 168, 0.06);
+    }
+
+    /* ==================== INTERACTIVE FINALE ==================== */
+    .finale {
+      text-align: center;
+    }
+
+    .finale-question {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1.85rem, 4.4vw, 3.05rem);
+      font-weight: 600;
+      color: var(--text);
+      max-width: 720px;
+      margin: 0 auto;
+      line-height: 1.3;
+    }
+
+    .btn-forever {
+      margin-top: 38px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: #fff;
+      border: 0;
+      padding: 17px 44px;
+      border-radius: 999px;
+      cursor: pointer;
+      background: linear-gradient(135deg, #ff5482 0%, #d93662 55%, #b3224a 100%);
+      box-shadow: 0 14px 36px rgba(232, 74, 118, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: transform 0.32s var(--ease-silk), box-shadow 0.32s var(--ease-silk);
+    }
+
+    .btn-forever:hover {
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 18px 46px rgba(232, 74, 118, 0.56), 0 0 28px rgba(243, 215, 168, 0.3);
+    }
+
+    .btn-forever:active {
+      transform: translateY(0) scale(0.99);
+    }
+
+    .promise-wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 1s var(--ease-silk), opacity 1s var(--ease-silk), margin-top 1s var(--ease-silk);
+    }
+
+    .promise-wrap.open {
+      max-height: 280px;
+      opacity: 1;
+      margin-top: 36px;
+    }
+
+    .promise-box {
+      padding: 32px 34px;
+      border-radius: 22px;
+      background: rgba(18, 7, 12, 0.76);
+      border: 1px solid rgba(243, 215, 168, 0.34);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.48);
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(1.3rem, 2.8vw, 1.65rem);
+      color: var(--gold);
+      line-height: 1.55;
+    }
+
+    /* ==================== FOOTER ==================== */
+    footer {
+      text-align: center;
+      padding: 58px 22px 70px;
+      background: var(--bg);
+      border-top: 1px solid rgba(243, 215, 168, 0.1);
+    }
+
+    .footer-names {
+      font-family: 'Dancing Script', cursive;
+      font-size: clamp(1.95rem, 4vw, 2.55rem);
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .footer-sub {
+      font-size: 0.78rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ==================== LIGHTBOX ==================== */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(8, 3, 6, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s var(--ease-silk);
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lb-content {
+      max-width: 920px;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transform: scale(0.94);
+      transition: transform 0.4s var(--ease-silk);
+    }
+
+    .lightbox.open .lb-content {
+      transform: scale(1);
+    }
+
+    .lb-content img {
+      max-width: 100%;
+      max-height: 75vh;
+      border-radius: 14px;
+      object-fit: contain;
+      border: 1px solid rgba(243, 215, 168, 0.24);
+      box-shadow: 0 26px 68px rgba(0, 0, 0, 0.78);
+    }
+
+    .lb-caption {
+      margin-top: 16px;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--gold);
+      text-align: center;
+    }
+
+    .lb-btn {
+      position: fixed;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1px solid rgba(243, 215, 168, 0.26);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      font-size: 1.4rem;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .lb-btn:hover {
+      background: var(--rose);
+      border-color: var(--rose);
+      transform: scale(1.06);
+    }
+
+    .lb-close { top: 20px; right: 20px; }
+    .lb-prev  { left: 20px; top: 50%; transform: translateY(-50%); }
+    .lb-next  { right: 20px; top: 50%; transform: translateY(-50%); }
+    .lb-prev:hover { transform: translateY(-50%) scale(1.06); }
+    .lb-next:hover { transform: translateY(-50%) scale(1.06); }
+
+    /* ==================== RESPONSIVE ==================== */
+    @media (max-width: 900px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .moon-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 40px 26px;
+        gap: 30px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .counter {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+      .reasons-grid {
+        grid-template-columns: 1fr;
+      }
+      .envelope-scene {
+        height: 250px;
+      }
+      .letter-paper {
+        padding: 34px 22px 28px;
+      }
+      .letter-body {
+        font-size: 1.18rem;
+      }
+      .block {
+        padding: 76px 0;
+      }
+      .lb-prev { left: 10px; }
+      .lb-next { right: 10px; }
+    }
+
+    /* Respect Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ambient Background Canvas: Golden Dust Motes & Translucent Hearts -->
+  <canvas id="ambientCanvas"></canvas>
+
+  <!-- ==================== 1. HERO SECTION ==================== -->
+  <header class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Our Love Story</div>
+      <h1>
+        <span id="name1" class="shimmer-gold">Saized Al Noor</span>
+        <span class="amp">&amp;</span>
+        <span id="name2" class="shimmer-gold">Rujba Hoque Shornil</span>
+      </h1>
+
+      <!-- Arched Rose-Gold Couple Portrait -->
+      <div class="couple-frame">
+        <div class="couple-frame-inner">
+          <img id="coupleImg" alt="Saized Al Noor and Rujba Hoque Shornil">
+          <div class="couple-fallback" id="coupleFallback">
+            <div class="monogram-circle">S &amp; R</div>
+            <p>Our Favorite Portrait</p>
+            <code id="coupleFileLabel">Couple_Photo.jpeg</code>
+          </div>
+        </div>
+      </div>
+
+      <p class="tagline" id="tagline">Together since April 4, 2026 — and for a lifetime.</p>
+
+      <!-- Live Anniversary Counter -->
+      <div class="counter" id="counter"></div>
+      <div class="since" id="since">Together since April 4, 2026 — and for a lifetime</div>
+
+      <a href="#gallery" class="scroll-cue">Scroll to our story ↓</a>
+    </div>
+  </header>
+
+  <!-- ==================== 2. OUR MEMORIES (9-PHOTO GALLERY) ==================== -->
+  <section class="block alt" id="gallery">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Captured Moments</div>
+        <h2>Our Memories</h2>
+        <p>Every frame holds a piece of my heart.</p>
+        <div class="divider"></div>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. THE MOON THE NIGHT WE KISSED ==================== -->
+  <section class="block" id="moon">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Written In The Sky</div>
+        <h2>The Moon The Night We Kissed</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="moon-card reveal">
+        <canvas id="starfieldCanvas"></canvas>
+        <div class="moon-visual">
+          <canvas id="moonCanvas"></canvas>
+        </div>
+        <div class="moon-info">
+          <div class="moon-script">That unforgettable night...</div>
+          <h3 id="moonPhaseName">Waning Gibbous</h3>
+          <div class="moon-date" id="moonDateDisplay">March 5, 2026</div>
+          <div class="moon-pill">
+            <span class="moon-dot"></span>
+            <span>Illumination: <strong id="moonIllumination">95%</strong></span>
+          </div>
+          <p class="moon-caption" id="moonCaption">Under this very moon on March 5, 2026, time stood still the moment we kissed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. WHY I LOVE YOU ==================== -->
+  <section class="block alt" id="reasons">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Countless Reasons</div>
+        <h2>Why I Love You</h2>
+        <p>Four truths my heart carries every single day.</p>
+        <div class="divider"></div>
+      </div>
+      <div class="reasons-grid" id="reasonGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. INTERACTIVE WAX-SEALED ENVELOPE LOVE LETTER ==================== -->
+  <section class="block" id="letter">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">From My Heart To Yours</div>
+        <h2>A Letter For You</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="envelope-stage reveal" id="envelopeStage">
+        <!-- Closed / Opening 3D Envelope -->
+        <div class="envelope-scene" id="envelopeScene" role="button" tabindex="0" aria-label="Open love letter envelope">
+          <div class="envelope-body">
+            <div class="envelope-letter-peek">
+              <span>My Dearest Rujba,</span>
+            </div>
+            <div class="envelope-pocket"></div>
+            <div class="envelope-address">
+              <div class="to-line">For My Dearest Rujba</div>
+            </div>
+            <div class="envelope-flap">
+              <div class="envelope-flap-face"></div>
+            </div>
+            <button type="button" class="wax-seal-btn" id="waxSealBtn" aria-label="Break wax seal to open letter">S ♥ R</button>
+          </div>
+        </div>
+        <div class="envelope-hint" id="envelopeHint">Tap the seal to open</div>
+
+        <!-- Expanded Readable Letter Stationery -->
+        <div class="letter-stationery" id="letterStationery" aria-hidden="true">
+          <div class="letter-paper">
+            <div class="letter-crest">S ♥ R</div>
+            <div class="letter-to" id="letterTo">My Dearest Rujba,</div>
+            <div class="letter-body" id="letterBody"></div>
+            <div class="letter-sign" id="letterSign">Forever yours, Saized Al Noor</div>
+            <div class="seal-back-wrap">
+              <button type="button" class="btn-seal-back" id="sealBackBtn">Seal it back</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. INTERACTIVE FINALE ==================== -->
+  <section class="block alt finale" id="finale">
+    <div class="wrap reveal">
+      <div class="section-head" style="margin-bottom: 24px;">
+        <div class="kicker">One Question, One Lifetime</div>
+      </div>
+      <h2 class="finale-question">Will you keep loving me till I am alive?</h2>
+      <button type="button" class="btn-forever" id="foreverBtn">Yes, Forever ♥</button>
+      <div class="promise-wrap" id="promiseWrap">
+        <div class="promise-box" id="promiseText"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. FOOTER ==================== -->
+  <footer>
+    <div class="footer-names" id="footerNames">Saized Al Noor &amp; Rujba Hoque Shornil</div>
+    <div class="footer-sub" id="footerSub">Made with all my love</div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo Viewer">
+    <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Close">×</button>
+    <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+    <div class="lb-content">
+      <img id="lbImg" src="" alt="">
+      <div class="lb-caption" id="lbCaption"></div>
+    </div>
+    <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Next photo">›</button>
+  </div>
+
+  <script>
+    /* =====================================================================
+       CONFIG — Personal details & smart local image filenames
+       ===================================================================== */
+    function buildPhotoCandidates(baseName, index) {
+      return [
+        `${baseName}.jpeg`,
+        `images/${baseName}.jpeg`,
+        `${baseName}.jpg`,
+        `images/${baseName}.jpg`,
+        `${baseName}.JPEG`,
+        `images/${baseName}.JPEG`,
+        `${baseName}.JPG`,
+        `images/${baseName}.JPG`,
+        `photo${index}.jpeg`,
+        `images/photo${index}.jpeg`,
+        `photo${index}.jpg`,
+        `images/photo${index}.jpg`
+      ];
+    }
+
+    const CONFIG = {
+      name1: "Saized Al Noor",
+      name2: "Rujba Hoque Shornil",
+      tagline: "Together since April 4, 2026 — and for a lifetime.",
+
+      // Relationship start date
+      togetherSince: "2026-04-04",
+      togetherTime: "00:00",
+
+      // Date of the night you kissed
+      firstKissDate: "2026-03-05",
+      moonCaption: "Under this very moon on March 5, 2026, time stood still the moment we kissed.",
+
+      // Featured couple photo in Hero
+      couplePhotoLabel: "Couple_Photo.jpeg",
+      couplePhotoCandidates: [
+        "Couple_Photo.jpeg",
+        "images/Couple_Photo.jpeg",
+        "Couple_Photo.jpg",
+        "images/Couple_Photo.jpg",
+        "Couple_Photo.JPEG",
+        "images/Couple_Photo.JPEG",
+        "couple_photo.jpeg",
+        "images/couple_photo.jpeg",
+        "couple_photo.jpg",
+        "images/couple_photo.jpg"
+      ],
+
+      // 9 Editorial Gallery Photos
+      photos: [
+        {
+          label: "Messenger_creation_6CB53EE9-C9E4-4DC7-B77F-BF500FEF29FD.jpeg",
+          candidates: buildPhotoCandidates("Messenger_creation_6CB53EE9-C9E4-4DC7-B77F-BF500FEF29FD", 1),
+          caption: "Every moment with you feels like magic"
+        },
+        {
+          label: "Messenger_creation_27AA2482-C7FE-41FF-8B48-2344D36C1687.jpeg",
+          candidates: buildPhotoCandidates("Messenger_creation_27AA2482-C7FE-41FF-8B48-2344D36C1687", 2),
+          caption: "My favourite view in the world"
+        },
+        {
+          label: "Messenger_creation_40F20BB4-21BA-44AB-AB0A-BFBC4239CE47.jpeg",
+          candidates: buildPhotoCandidates("Messenger_creation_40F20BB4-21BA-44AB-AB0A-BFBC4239CE47", 3),
+          caption: "Always glowing, always mine"
+        },
+        {
+          label: "Messenger_creation_57C3A6F4-829D-4DCF-BB1F-EAFDA3CBBD04.jpeg",
+          candidates: buildPhotoCandidates("Messenger_creation_57C3A6F4-829D-4DCF-BB1F-EAFDA3CBBD04", 4),
+          caption: "The smile that makes everything better"
+        },
+        {
+          label: "Messenger_creation_622B6B06-0F9E-45C8-BF9E-D74AEA2F0298.jpeg",
+          candidates: buildPhotoCandidates("Messenger_creation_622B6B06-0F9E-45C8-BF9E-D74AEA2F0298", 5),
+          caption: "My peace, my home"
+        },
+        {
+          label: "Messenger_creation_6838A0BF-B563-4BA2-82F5-CE55335C5CC6.jpeg",
+          candidates: buildPhotoCandidates("Messenger_creation_6838A0BF-B563-4BA2-82F5-CE55335C5CC6", 6),
+          caption: "You light up every ordinary day"
+        },
+        {
+          label: "Messenger_creation_19324C86-8B6F-42AD-A976-EC15E953C03E.jpeg",
+          candidates: buildPhotoCandidates("Messenger_creation_19324C86-8B6F-42AD-A976-EC15E953C03E", 7),
+          caption: "Forever my greatest adventure"
+        },
+        {
+          label: "Messenger_creation_B8CDAE4C-937A-4E8B-9577-D138C016B058.jpeg",
+          candidates: buildPhotoCandidates("Messenger_creation_B8CDAE4C-937A-4E8B-9577-D138C016B058", 8),
+          caption: "Grace, warmth, and endless kindness"
+        },
+        {
+          label: "Messenger_creation_E57329A1-65C3-4510-A991-CC00355BFDC5.jpeg",
+          candidates: buildPhotoCandidates("Messenger_creation_E57329A1-65C3-4510-A991-CC00355BFDC5", 9),
+          caption: "Here's to a lifetime of memories"
+        }
+      ],
+
+      // 4 Exact Reasons
+      reasons: [
+        "You feel like home, wherever we are.",
+        "The way you always keep me in check.",
+        "Your heart, the kindest to me.",
+        "Every dream that's better because you're in it."
+      ],
+
+      // Love Letter
+      letterTo: "My Dearest Rujba,",
+      letter: `Maybe I am not the best, nor even the one you deserve—yet somehow, I am the lucky one you got.
+
+I want you to be the happiest girl in the world with me.
+
+You are my best friend, my greatest adventure, and the love I never want to live without. Every ordinary day becomes extraordinary simply because you're in it.
+
+I've thought about this more than anything in my life, and my heart is certain. So here it is, the question it's been asking all along...
+
+Will you keep loving me till I am alive?`,
+      letterSign: "Forever yours, Saized Al Noor",
+
+      // Finale Promise
+      promiseMessage: "Thank you for being my home, my peace, and my forever. I love you endlessly, Rujba.",
+
+      // Footer
+      footerSub: "Made with all my love"
+    };
+
+    const $ = id => document.getElementById(id);
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* =====================================================================
+       SMART AUTOMATIC IMAGE FALLBACK LOADER
+       ===================================================================== */
+    function tryLoadImage(imgElement, candidates, onSuccess, onFail) {
+      let attempt = 0;
+      function next() {
+        if (attempt >= candidates.length) {
+          if (typeof onFail === 'function') onFail();
+          return;
+        }
+        const src = candidates[attempt++];
+        const probe = new Image();
+        probe.onload = () => {
+          imgElement.src = src;
+          if (typeof onSuccess === 'function') onSuccess(src);
+        };
+        probe.onerror = next;
+        probe.src = src;
+      }
+      next();
+    }
+
+    /* =====================================================================
+       POPULATE TEXT
+       ===================================================================== */
+    document.title = `${CONFIG.name1} & ${CONFIG.name2} — Our Love Story`;
+    $('name1').textContent = CONFIG.name1;
+    $('name2').textContent = CONFIG.name2;
+    $('tagline').textContent = CONFIG.tagline;
+    $('coupleFileLabel').textContent = CONFIG.couplePhotoLabel;
+    $('moonCaption').textContent = CONFIG.moonCaption;
+    $('letterTo').textContent = CONFIG.letterTo;
+    $('letterBody').textContent = CONFIG.letter;
+    $('letterSign').textContent = CONFIG.letterSign;
+    $('promiseText').textContent = CONFIG.promiseMessage;
+    $('footerNames').textContent = `${CONFIG.name1} & ${CONFIG.name2}`;
+    $('footerSub').textContent = CONFIG.footerSub;
+
+    /* =====================================================================
+       LIVE ANNIVERSARY COUNTER WITH SMOOTH NUMBER TICKS
+       ===================================================================== */
+    const [sy, sm, sd] = CONFIG.togetherSince.split('-').map(Number);
+    const [sh, smin] = (CONFIG.togetherTime || "00:00").split(':').map(Number);
+    const startDate = new Date(sy, sm - 1, sd, sh, smin, 0);
+
+    $('since').textContent = `Together since ${startDate.toLocaleDateString('en-US', {
+      year: 'numeric', month: 'long', day: 'numeric'
+    })} — and for a lifetime`;
+
+    let prevCounterValues = {};
+
+    function updateCounter() {
+      const now = new Date();
+      if (now < startDate) return;
+
+      let years = now.getFullYear() - startDate.getFullYear();
+      let months = now.getMonth() - startDate.getMonth();
+      let days = now.getDate() - startDate.getDate();
+
+      if (days < 0) {
+        months--;
+        const prevMonthLastDay = new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+        days += prevMonthLastDay;
+      }
+      if (months < 0) {
+        years--;
+        months += 12;
+      }
+
+      const hours = String(now.getHours()).padStart(2, '0');
+      const minutes = String(now.getMinutes()).padStart(2, '0');
+      const seconds = String(now.getSeconds()).padStart(2, '0');
+
+      const units = [];
+      if (years >= 1) units.push(["Years", String(years)]);
+      units.push(
+        ["Months", String(months)],
+        ["Days", String(days)],
+        ["Hours", hours],
+        ["Minutes", minutes],
+        ["Seconds", seconds]
+      );
+
+      const container = $('counter');
+      if (container.children.length !== units.length) {
+        container.innerHTML = units
+          .map(([label, val]) => `<div class="unit"><b data-unit="${label}">${val}</b><span>${label}</span></div>`)
+          .join('');
+      } else {
+        units.forEach(([label, val]) => {
+          if (prevCounterValues[label] !== val) {
+            const el = container.querySelector(`b[data-unit="${label}"]`);
+            if (el) {
+              el.textContent = val;
+              el.classList.remove('tick');
+              void el.offsetWidth;
+              el.classList.add('tick');
+            }
+          }
+        });
+      }
+
+      units.forEach(([label, val]) => { prevCounterValues[label] = val; });
+    }
+    updateCounter();
+    setInterval(updateCounter, 1000);
+
+    /* =====================================================================
+       COUPLE PORTRAIT LOADER
+       ===================================================================== */
+    const coupleImg = $('coupleImg');
+    const coupleFallback = $('coupleFallback');
+
+    tryLoadImage(
+      coupleImg,
+      CONFIG.couplePhotoCandidates,
+      (resolvedSrc) => {
+        coupleImg.style.display = 'block';
+        coupleFallback.style.display = 'none';
+        coupleImg.addEventListener('click', () => {
+          openSingleLightbox(resolvedSrc, `${CONFIG.name1} & ${CONFIG.name2}`);
+        });
+      },
+      () => {
+        coupleImg.style.display = 'none';
+        coupleFallback.style.display = 'flex';
+      }
+    );
+
+    /* =====================================================================
+       9-PHOTO EDITORIAL GALLERY + SUBTLE 3D TILT + LIGHTBOX
+       ===================================================================== */
+    const galleryGrid = $('galleryGrid');
+    const loadedIndices = [];
+    const resolvedPhotoSrcs = {};
+
+    CONFIG.photos.forEach((photo, idx) => {
+      const card = document.createElement('div');
+      card.className = 'photo-card reveal';
+      card.style.setProperty('--delay', `${(idx % 3) * 90}ms`);
+      card.innerHTML = `
+        <div class="photo-ph">
+          <span class="ph-num">Memory ${String(idx + 1).padStart(2, '0')}</span>
+          <code>${photo.label}</code>
+        </div>
+        <div class="photo-cap">${photo.caption}</div>
+      `;
+
+      // Subtle 3D hover tilt on desktop
+      if (!prefersReducedMotion) {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const rx = ((e.clientY - rect.top) / rect.height - 0.5) * -8;
+          const ry = ((e.clientX - rect.left) / rect.width - 0.5) * 8;
+          card.style.transform = `translateY(-6px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      }
+
+      const img = document.createElement('img');
+      img.alt = photo.caption;
+      img.loading = 'lazy';
+
+      tryLoadImage(
+        img,
+        photo.candidates,
+        (resolvedSrc) => {
+          resolvedPhotoSrcs[idx] = resolvedSrc;
+          loadedIndices.push(idx);
+          loadedIndices.sort((a, b) => a - b);
+          const ph = card.querySelector('.photo-ph');
+          if (ph) ph.style.display = 'none';
+          card.prepend(img);
+          card.style.cursor = 'zoom-in';
+          card.addEventListener('click', () => openGalleryLightbox(idx));
+        },
+        () => {}
+      );
+
+      galleryGrid.appendChild(card);
+    });
+
+    /* Lightbox */
+    const lightbox = $('lightbox');
+    const lbImg = $('lbImg');
+    const lbCaption = $('lbCaption');
+    const lbPrev = $('lbPrev');
+    const lbNext = $('lbNext');
+    let currentLbIndex = -1;
+
+    function openGalleryLightbox(idx) {
+      currentLbIndex = idx;
+      const item = CONFIG.photos[idx];
+      lbImg.src = resolvedPhotoSrcs[idx] || item.candidates[0];
+      lbCaption.textContent = item.caption;
+      lbPrev.style.display = loadedIndices.length > 1 ? 'grid' : 'none';
+      lbNext.style.display = loadedIndices.length > 1 ? 'grid' : 'none';
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openSingleLightbox(src, caption) {
+      currentLbIndex = -1;
+      lbImg.src = src;
+      lbCaption.textContent = caption;
+      lbPrev.style.display = 'none';
+      lbNext.style.display = 'none';
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function stepLightbox(dir) {
+      if (currentLbIndex === -1 || loadedIndices.length <= 1) return;
+      const pos = loadedIndices.indexOf(currentLbIndex);
+      const nextPos = (pos + dir + loadedIndices.length) % loadedIndices.length;
+      openGalleryLightbox(loadedIndices[nextPos]);
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    $('lbClose').addEventListener('click', closeLightbox);
+    lbPrev.addEventListener('click', (e) => { e.stopPropagation(); stepLightbox(-1); });
+    lbNext.addEventListener('click', (e) => { e.stopPropagation(); stepLightbox(1); });
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+      if (e.key === 'ArrowRight') stepLightbox(1);
+    });
+
+    /* =====================================================================
+       ULTRA-REALISTIC PROCEDURAL LUNAR PHASE RENDERER (March 5, 2026)
+       Pixel-by-pixel spherical normal lighting, layered value-noise regolith,
+       recognizable lunar maria basins, multi-scale craters, limb darkening,
+       and cool-blue earthshine.
+       ===================================================================== */
+    const SYNODIC_MONTH = 29.53058867;
+    // Anchored to exact New Moon on Feb 17, 2026 12:01 UTC for high accuracy
+    const ANCHOR_NEW_MOON_UTC = Date.UTC(2026, 1, 17, 12, 1, 0);
+
+    function getMoonPhaseInfo(dateStr) {
+      const [y, m, d] = dateStr.split('-').map(Number);
+      // 21:00 local evening (15:00 UTC in Bangladesh +06)
+      const targetUtc = Date.UTC(y, m - 1, d, 15, 0, 0);
+      const daysSince = (targetUtc - ANCHOR_NEW_MOON_UTC) / 86400000;
+      const cycle = ((daysSince % SYNODIC_MONTH) + SYNODIC_MONTH) % SYNODIC_MONTH;
+      const phase = cycle / SYNODIC_MONTH; // 0=New, 0.5=Full, 1=New
+      const illumination = (1 - Math.cos(phase * 2 * Math.PI)) / 2;
+
+      let name = "Full Moon";
+      if (phase < 0.03 || phase >= 0.97) name = "New Moon";
+      else if (phase < 0.22) name = "Waxing Crescent";
+      else if (phase < 0.28) name = "First Quarter";
+      else if (phase < 0.47) name = "Waxing Gibbous";
+      else if (phase < 0.53) name = "Full Moon";
+      else if (phase < 0.72) name = "Waning Gibbous";
+      else if (phase < 0.78) name = "Last Quarter";
+      else name = "Waning Crescent";
+
+      const displayDate = new Date(y, m - 1, d).toLocaleDateString('en-US', {
+        year: 'numeric', month: 'long', day: 'numeric'
+      });
+
+      return { phase, illumination, name, displayDate };
+    }
+
+    // Deterministic 2D value noise for realistic lunar regolith
+    function hash2D(ix, iy) {
+      let n = Math.sin(ix * 127.1 + iy * 311.7) * 43758.5453123;
+      return n - Math.floor(n);
+    }
+
+    function valueNoise(x, y) {
+      const ix = Math.floor(x);
+      const iy = Math.floor(y);
+      const fx = x - ix;
+      const fy = y - iy;
+      const ux = fx * fx * (3 - 2 * fx);
+      const uy = fy * fy * (3 - 2 * fy);
+      const a = hash2D(ix, iy);
+      const b = hash2D(ix + 1, iy);
+      const c = hash2D(ix, iy + 1);
+      const d = hash2D(ix + 1, iy + 1);
+      return a + (b - a) * ux + (c - a) * uy + (a - b - c + d) * ux * uy;
+    }
+
+    function fbm(x, y) {
+      let v = 0, amp = 0.5, freq = 1;
+      for (let i = 0; i < 4; i++) {
+        v += amp * valueNoise(x * freq, y * freq);
+        freq *= 2.05;
+        amp *= 0.5;
+      }
+      return v;
+    }
+
+    function renderPhotorealisticMoon(dateStr) {
+      const canvas = $('moonCanvas');
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const cssSize = 280;
+      const size = Math.round(cssSize * dpr);
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext('2d');
+
+      const { phase, illumination, name, displayDate } = getMoonPhaseInfo(dateStr);
+      $('moonPhaseName').textContent = name;
+      $('moonDateDisplay').textContent = displayDate;
+      $('moonIllumination').textContent = `${Math.round(illumination * 100)}%`;
+
+      const cx = size / 2;
+      const cy = size / 2;
+      const radius = size * 0.36;
+
+      ctx.clearRect(0, 0, size, size);
+
+      // Multi-layered atmospheric lunar halo
+      const outerHalo = ctx.createRadialGradient(cx, cy, radius * 0.88, cx, cy, radius * 1.48);
+      outerHalo.addColorStop(0, `rgba(248, 228, 192, ${0.18 + illumination * 0.16})`);
+      outerHalo.addColorStop(0.45, `rgba(243, 215, 168, ${0.06 + illumination * 0.08})`);
+      outerHalo.addColorStop(0.75, `rgba(255, 158, 181, ${0.02 + illumination * 0.03})`);
+      outerHalo.addColorStop(1, 'rgba(12, 5, 11, 0)');
+      ctx.fillStyle = outerHalo;
+      ctx.beginPath();
+      ctx.arc(cx, cy, radius * 1.48, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Sun direction vector from lunar phase:
+      // phase 0.5 (Full) -> sun directly behind viewer (0, 0, 1)
+      // phase 0.25 (First Quarter) -> sun from right (+1, 0, 0)
+      // phase 0.75 (Last Quarter) -> sun from left (-1, 0, 0)
+      const phaseAngle = phase * Math.PI * 2;
+      const sx = Math.sin(phaseAngle);
+      const sy = -0.09; // slight selenographic tilt
+      const sz = -Math.cos(phaseAngle);
+      const sLen = Math.hypot(sx, sy, sz);
+      const sunX = sx / sLen, sunY = sy / sLen, sunZ = sz / sLen;
+
+      // Recognizable lunar maria basins (normalized disc coords)
+      const maria = [
+        { x: -0.34, y: -0.05, rx: 0.32, ry: 0.42, d: 0.34 }, // Oceanus Procellarum
+        { x: -0.18, y: -0.34, rx: 0.25, ry: 0.22, d: 0.36 }, // Mare Imbrium
+        { x:  0.14, y: -0.26, rx: 0.18, ry: 0.17, d: 0.30 }, // Mare Serenitatis
+        { x:  0.28, y: -0.04, rx: 0.20, ry: 0.17, d: 0.33 }, // Mare Tranquillitatis
+        { x:  0.54, y: -0.16, rx: 0.11, ry: 0.12, d: 0.34 }, // Mare Crisium
+        { x:  0.42, y:  0.16, rx: 0.14, ry: 0.15, d: 0.28 }, // Mare Fecunditatis
+        { x: -0.16, y:  0.22, rx: 0.18, ry: 0.15, d: 0.24 }  // Mare Nubium
+      ];
+
+      // Multi-scale impact craters (Tycho, Copernicus, Kepler, plus smaller ones)
+      const craters = [
+        { x: -0.08, y:  0.58, r: 0.065, depth: 0.35, ray: true },  // Tycho
+        { x: -0.26, y: -0.10, r: 0.060, depth: 0.32, ray: true },  // Copernicus
+        { x: -0.44, y: -0.06, r: 0.036, depth: 0.26, ray: false }, // Kepler
+        { x:  0.18, y:  0.34, r: 0.052, depth: 0.25, ray: false },
+        { x:  0.36, y: -0.36, r: 0.044, depth: 0.22, ray: false },
+        { x: -0.02, y: -0.52, r: 0.048, depth: 0.24, ray: false },
+        { x:  0.04, y:  0.14, r: 0.038, depth: 0.20, ray: false },
+        { x: -0.32, y:  0.36, r: 0.042, depth: 0.22, ray: false },
+        { x:  0.46, y:  0.32, r: 0.032, depth: 0.20, ray: false },
+        { x: -0.52, y: -0.28, r: 0.034, depth: 0.22, ray: false },
+        { x:  0.22, y: -0.46, r: 0.028, depth: 0.18, ray: false },
+        { x: -0.14, y:  0.04, r: 0.026, depth: 0.18, ray: false }
+      ];
+
+      // Offscreen pixel buffer for crisp lunar sphere
+      const imgData = ctx.createImageData(size, size);
+      const data = imgData.data;
+
+      for (let py = 0; py < size; py++) {
+        const ny = (py - cy) / radius;
+        const ny2 = ny * ny;
+        if (ny2 > 1.03) continue;
+
+        for (let px = 0; px < size; px++) {
+          const nx = (px - cx) / radius;
+          const r2 = nx * nx + ny2;
+          if (r2 > 1.02) continue;
+
+          // Anti-aliased spherical edge alpha
+          const dist = Math.sqrt(r2);
+          const edgeAlpha = dist > 0.985 ? Math.max(0, (1.0 - dist) / 0.015) : 1.0;
+          if (edgeAlpha <= 0) continue;
+
+          const nz = Math.sqrt(Math.max(0, 1.0 - Math.min(1, r2)));
+
+          // Spherical coordinates for distortion-free regolith noise
+          const u = nx * 3.8 + 4.2;
+          const v = ny * 3.8 + 7.1;
+          const nBase = fbm(u, v);
+          const nFine = valueNoise(nx * 18 + 11, ny * 18 + 3);
+
+          // Base highland albedo
+          let albedo = 0.72 + (nBase - 0.5) * 0.28 + (nFine - 0.5) * 0.09;
+
+          // Carve dark basaltic lunar maria
+          for (let m = 0; m < maria.length; m++) {
+            const mb = maria[m];
+            const dx = (nx - mb.x) / mb.rx;
+            const dy = (ny - mb.y) / mb.ry;
+            const md = dx * dx + dy * dy;
+            if (md < 1.35) {
+              const warp = (nBase - 0.5) * 0.35;
+              const t = Math.max(0, 1 - (md + warp));
+              albedo -= t * t * mb.d;
+            }
+          }
+
+          // Multi-scale craters with sunlit rims & soft inner shadows
+          let craterBump = 0;
+          for (let c = 0; c < craters.length; c++) {
+            const cr = craters[c];
+            const cdx = nx - cr.x;
+            const cdy = ny - cr.y;
+            const cd = Math.hypot(cdx, cdy);
+            if (cd < cr.r * 1.45) {
+              const normD = cd / cr.r;
+              if (normD < 1.0) {
+                // Bowl interior + directional rim shading
+                const bowl = (1 - normD * normD) * cr.depth;
+                const rimDir = (cdx * sunX + cdy * sunY) / (cd + 0.0001);
+                craterBump += rimDir * bowl * 0.55 - bowl * 0.22;
+              } else {
+                // Bright ejecta rim
+                const rim = Math.max(0, 1 - (normD - 1.0) / 0.45);
+                albedo += rim * rim * (cr.ray ? 0.16 : 0.08);
+              }
+            }
+          }
+
+          albedo = Math.max(0.24, Math.min(0.98, albedo + craterBump));
+
+          // Physically-plausible Lambertian + Lommel-Seeliger lunar lighting
+          const ndotl = nx * sunX + ny * sunY + nz * sunZ;
+          // Soft terminator transition
+          const lit = ndotl > 0
+            ? Math.pow(ndotl, 0.78) * 1.08
+            : Math.max(0, (ndotl + 0.07) / 0.07) * 0.06;
+
+          // Subtle 3D spherical limb darkening
+          const limb = 0.78 + 0.22 * Math.pow(nz, 0.5);
+
+          // Cool-blue earthshine illuminating the shadowed side
+          const shadowWeight = Math.max(0, 1 - lit * 2.2);
+          const earthR = 36 * albedo * shadowWeight;
+          const earthG = 44 * albedo * shadowWeight;
+          const earthB = 62 * albedo * shadowWeight;
+
+          // Warm champagne-ivory sunlit lunar surface
+          const sunScale = lit * limb * albedo;
+          const rCol = Math.min(255, Math.round(sunScale * 255 + earthR));
+          const gCol = Math.min(255, Math.round(sunScale * 244 + earthG));
+          const bCol = Math.min(255, Math.round(sunScale * 224 + earthB));
+
+          const idx = (py * size + px) * 4;
+          data[idx]     = rCol;
+          data[idx + 1] = gCol;
+          data[idx + 2] = bCol;
+          data[idx + 3] = Math.round(edgeAlpha * 255);
+        }
+      }
+
+      // Composite lunar sphere onto canvas (preserving halo behind it)
+      const moonLayer = document.createElement('canvas');
+      moonLayer.width = size;
+      moonLayer.height = size;
+      moonLayer.getContext('2d').putImageData(imgData, 0, 0);
+      ctx.drawImage(moonLayer, 0, 0);
+    }
+
+    renderPhotorealisticMoon(CONFIG.firstKissDate);
+
+    /* =====================================================================
+       ANIMATED STARFIELD & GENTLE SHOOTING STARS ON MOON CARD
+       ===================================================================== */
+    (function initMoonStarfield() {
+      const sfCanvas = $('starfieldCanvas');
+      const sfCtx = sfCanvas.getContext('2d');
+      let sfW = 0, sfH = 0;
+      const stars = [];
+      let shootingStar = null;
+
+      function resizeStarfield() {
+        const rect = sfCanvas.parentElement.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        sfW = rect.width;
+        sfH = rect.height;
+        sfCanvas.width = sfW * dpr;
+        sfCanvas.height = sfH * dpr;
+        sfCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        stars.length = 0;
+        const count = Math.min(95, Math.floor((sfW * sfH) / 4800));
+        for (let i = 0; i < count; i++) {
+          stars.push({
+            x: Math.random() * sfW,
+            y: Math.random() * sfH,
+            r: 0.45 + Math.random() * 1.35,
+            baseAlpha: 0.25 + Math.random() * 0.6,
+            speed: 0.008 + Math.random() * 0.022,
+            phase: Math.random() * Math.PI * 2,
+            tint: Math.random() > 0.65 ? '#f3d7a8' : (Math.random() > 0.5 ? '#ffe7ee' : '#ffffff')
+          });
+        }
+      }
+
+      window.addEventListener('resize', resizeStarfield);
+      resizeStarfield();
+
+      function drawStarfield(time) {
+        sfCtx.clearRect(0, 0, sfW, sfH);
+
+        for (let i = 0; i < stars.length; i++) {
+          const s = stars[i];
+          const twinkle = 0.55 + 0.45 * Math.sin(time * s.speed * 0.08 + s.phase);
+          sfCtx.globalAlpha = s.baseAlpha * twinkle;
+          sfCtx.fillStyle = s.tint;
+          sfCtx.beginPath();
+          sfCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          sfCtx.fill();
+        }
+
+        // Occasional gentle shooting star
+        if (!prefersReducedMotion && !shootingStar && Math.random() < 0.0035) {
+          shootingStar = {
+            x: Math.random() * sfW * 0.7 + sfW * 0.15,
+            y: Math.random() * sfH * 0.35,
+            vx: 4.5 + Math.random() * 2.5,
+            vy: 1.6 + Math.random() * 1.4,
+            life: 1.0
+          };
+        }
+
+        if (shootingStar) {
+          const ss = shootingStar;
+          const grad = sfCtx.createLinearGradient(ss.x, ss.y, ss.x - ss.vx * 11, ss.y - ss.vy * 11);
+          grad.addColorStop(0, `rgba(255, 245, 224, ${ss.life * 0.85})`);
+          grad.addColorStop(1, 'rgba(255, 245, 224, 0)');
+          sfCtx.globalAlpha = 1;
+          sfCtx.strokeStyle = grad;
+          sfCtx.lineWidth = 1.4;
+          sfCtx.beginPath();
+          sfCtx.moveTo(ss.x, ss.y);
+          sfCtx.lineTo(ss.x - ss.vx * 11, ss.y - ss.vy * 11);
+          sfCtx.stroke();
+
+          ss.x += ss.vx;
+          ss.y += ss.vy;
+          ss.life -= 0.025;
+          if (ss.life <= 0) shootingStar = null;
+        }
+
+        if (!prefersReducedMotion) {
+          requestAnimationFrame(drawStarfield);
+        }
+      }
+
+      requestAnimationFrame(drawStarfield);
+    })();
+
+    /* =====================================================================
+       WHY I LOVE YOU (2x2 GRID WITH ROMAN NUMERALS & STAGGERED REVEAL)
+       ===================================================================== */
+    const romanNumerals = ["I", "II", "III", "IV"];
+    const reasonGrid = $('reasonGrid');
+    CONFIG.reasons.forEach((reason, i) => {
+      const card = document.createElement('div');
+      card.className = 'reason-card reveal';
+      card.style.setProperty('--delay', `${i * 110}ms`);
+      card.innerHTML = `
+        <div class="reason-top">
+          <span class="reason-num">${romanNumerals[i] || String(i + 1).padStart(2, '0')}</span>
+          <span class="reason-heart">♥</span>
+        </div>
+        <p class="reason-text">${reason}</p>
+      `;
+      reasonGrid.appendChild(card);
+    });
+
+    /* =====================================================================
+       INTERACTIVE 3D WAX-SEALED ENVELOPE LOVE LETTER
+       ===================================================================== */
+    const envelopeStage = $('envelopeStage');
+    const envelopeScene = $('envelopeScene');
+    const waxSealBtn = $('waxSealBtn');
+    const letterStationery = $('letterStationery');
+    const sealBackBtn = $('sealBackBtn');
+    let envelopeBusy = false;
+
+    function openEnvelope() {
+      if (envelopeBusy || envelopeStage.classList.contains('opened')) return;
+      envelopeBusy = true;
+      envelopeStage.classList.add('opening');
+
+      setTimeout(() => {
+        envelopeStage.classList.add('opened');
+        letterStationery.setAttribute('aria-hidden', 'false');
+        envelopeBusy = false;
+      }, 680);
+    }
+
+    function closeEnvelope() {
+      if (envelopeBusy || !envelopeStage.classList.contains('opened')) return;
+      envelopeBusy = true;
+      envelopeStage.classList.remove('opened');
+      letterStationery.setAttribute('aria-hidden', 'true');
+
+      setTimeout(() => {
+        envelopeStage.classList.remove('opening');
+        envelopeBusy = false;
+      }, 420);
+    }
+
+    waxSealBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      openEnvelope();
+    });
+    envelopeScene.addEventListener('click', openEnvelope);
+    envelopeScene.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openEnvelope();
+      }
+    });
+    sealBackBtn.addEventListener('click', closeEnvelope);
+
+    /* =====================================================================
+       INTERACTIVE FINALE
+       ===================================================================== */
+    const foreverBtn = $('foreverBtn');
+    const promiseWrap = $('promiseWrap');
+    let promised = false;
+
+    foreverBtn.addEventListener('click', () => {
+      triggerCelebrationBurst();
+      if (!promised) {
+        promised = true;
+        foreverBtn.textContent = "Forever & Always ♥";
+        promiseWrap.classList.add('open');
+      }
+    });
+
+    /* =====================================================================
+       SMOOTH SCROLL REVEALS
+       ===================================================================== */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    /* =====================================================================
+       AMBIENT FLOATING HEARTS & GOLDEN DUST MOTES (DPR-SCALED 60FPS)
+       ===================================================================== */
+    const ambientCanvas = $('ambientCanvas');
+    const ambientCtx = ambientCanvas.getContext('2d');
+    let W = 0, H = 0;
+    const particles = [];
+
+    function resizeAmbient() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = window.innerWidth;
+      H = window.innerHeight;
+      ambientCanvas.width = W * dpr;
+      ambientCanvas.height = H * dpr;
+      ambientCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    window.addEventListener('resize', resizeAmbient);
+    resizeAmbient();
+
+    function spawnParticle(x, y, isBurst = false) {
+      const isDust = Math.random() > 0.42;
+      particles.push({
+        type: isDust ? 'dust' : 'heart',
+        x: x ?? Math.random() * W,
+        y: y ?? H + 20,
+        size: isBurst ? (6 + Math.random() * 11) : (isDust ? 1.3 + Math.random() * 2.4 : 7 + Math.random() * 10),
+        vx: isBurst ? (Math.random() - 0.5) * 7.5 : (Math.random() - 0.5) * 0.32,
+        vy: isBurst ? -(2.4 + Math.random() * 6.5) : -(0.26 + Math.random() * 0.62),
+        gravity: isBurst ? 0.055 : 0,
+        alpha: isBurst ? (0.8 + Math.random() * 0.2) : (0.14 + Math.random() * 0.32),
+        fade: isBurst ? 0.0075 : 0,
+        sway: Math.random() * Math.PI * 2,
+        color: isDust
+          ? (Math.random() > 0.4 ? '#f3d7a8' : '#fff7e6')
+          : (Math.random() > 0.5 ? '#e84a76' : '#ff9eb5')
+      });
+    }
+
+    function drawHeart(p) {
+      ambientCtx.save();
+      ambientCtx.translate(p.x, p.y);
+      ambientCtx.scale(p.size / 20, p.size / 20);
+      ambientCtx.globalAlpha = Math.max(0, p.alpha);
+      ambientCtx.fillStyle = p.color;
+      ambientCtx.beginPath();
+      ambientCtx.moveTo(0, 6);
+      ambientCtx.bezierCurveTo(-18, -6, -8, -20, 0, -8);
+      ambientCtx.bezierCurveTo(8, -20, 18, -6, 0, 6);
+      ambientCtx.fill();
+      ambientCtx.restore();
+    }
+
+    function drawDust(p) {
+      ambientCtx.save();
+      ambientCtx.globalAlpha = Math.max(0, p.alpha);
+      ambientCtx.fillStyle = p.color;
+      ambientCtx.shadowBlur = 10;
+      ambientCtx.shadowColor = p.color;
+      ambientCtx.beginPath();
+      ambientCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+      ambientCtx.fill();
+      ambientCtx.restore();
+    }
+
+    function triggerCelebrationBurst() {
+      const ox = W / 2;
+      const oy = H * 0.62;
+      for (let i = 0; i < 72; i++) {
+        spawnParticle(ox, oy, true);
+      }
+    }
+
+    function animateAmbient() {
+      ambientCtx.clearRect(0, 0, W, H);
+      if (!prefersReducedMotion && Math.random() < 0.07 && particles.length < 110) {
+        spawnParticle();
+      }
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.sway += 0.015;
+        p.x += p.vx + (p.gravity === 0 ? Math.sin(p.sway) * 0.18 : 0);
+        p.y += p.vy;
+        p.vy += p.gravity;
+        p.alpha -= p.fade;
+        if (p.type === 'heart') drawHeart(p);
+        else drawDust(p);
+        if (p.y < -30 || p.y > H + 40 || p.alpha <= 0) {
+          particles.splice(i, 1);
+        }
+      }
+      requestAnimationFrame(animateAmbient);
+    }
+
+    window.addEventListener('load', animateAmbient);
+  </script>
+</body>
+</html>
